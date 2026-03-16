@@ -79,19 +79,6 @@ public class Patient {
         this.registeredDate = registeredDate;
     }
 
-    @NotNull
-    @Email
-    @Column(unique = true)
-    private String email;
-
-    @NotNull
-    private  String address;
-
-    @NotNull
-    private LocalDate dateofBirth;
-
-    @NotNull
-    private  LocalDate registeredDate;
 
 
 }
